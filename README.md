@@ -58,6 +58,15 @@ npm install
 npm start
 ```
 
+### **Deploy to GitHub Pages:**
+
+```bash
+# Deploy to GitHub Pages
+npm run deploy
+```
+
+**Note**: The project is configured to deploy to `https://bait07.github.io/Luminos/`
+
 ### **Available Scripts:**
 ```bash
 npm start          # Start development server
@@ -65,6 +74,7 @@ npm run build      # Build for production
 npm run test       # Run tests
 npm run lint       # Run ESLint
 npm run format     # Run Prettier
+npm run deploy     # Deploy to GitHub Pages
 ```
 
 ## 📁 Project Structure
