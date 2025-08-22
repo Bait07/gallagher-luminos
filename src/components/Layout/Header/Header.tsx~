@@ -97,12 +97,12 @@ const Header: React.FC<HeaderProps> = ({ onMenuClick }) => {
               </Typography>
               <Box sx={headerStyles.underline} />
             </Box>
-            <Box
-              component="img"
-              src="/icons/gb_logo.png"
-              alt="Gallagher Bassett"
-              sx={headerStyles.logo}
-            />
+                         <Box
+               component="img"
+               src={process.env.PUBLIC_URL + '/icons/gb_logo.png'}
+               alt="Gallagher Bassett"
+               sx={headerStyles.logo}
+             />
           </Box>
 
           {/* Navigation buttons - hidden on mobile */}
@@ -156,8 +156,6 @@ const Header: React.FC<HeaderProps> = ({ onMenuClick }) => {
               </Button>
             </Box>
           )}
-
-          
         </Toolbar>
       </Container>
 

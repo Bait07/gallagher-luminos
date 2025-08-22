@@ -99,7 +99,7 @@ const Header: React.FC<HeaderProps> = ({ onMenuClick }) => {
             </Box>
             <Box
               component="img"
-              src="/icons/gb_logo.png"
+              src={process.env.PUBLIC_URL + '/icons/gb_logo.png'}
               alt="Gallagher Bassett"
               sx={headerStyles.logo}
             />

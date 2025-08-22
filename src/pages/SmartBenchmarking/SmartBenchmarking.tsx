@@ -275,7 +275,7 @@ const SmartBenchmarking: React.FC = () => {
           <Box sx={{ mb: 6, textAlign: 'center' }}>
             <Box
               component="img"
-              src="/images/sl-1.jpg"
+              src={process.env.PUBLIC_URL + '/images/sl-1.jpg'}
               alt="SMART Benchmarking Slide 1"
               sx={{
                 maxWidth: '100%',
@@ -590,7 +590,7 @@ const SmartBenchmarking: React.FC = () => {
           <Box sx={{ mb: 6, textAlign: 'center' }}>
             <Box
               component="img"
-              src="/images/slide2.jpg"
+              src={process.env.PUBLIC_URL + '/images/slide2.jpg'}
               alt="SMART Benchmarking Slide 2"
               sx={{
                 maxWidth: '100%',

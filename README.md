@@ -65,7 +65,7 @@ npm start
 npm run deploy
 ```
 
-**Note**: The project is configured to deploy to `https://bait07.github.io/Luminos/`
+**Note**: The project is configured to deploy to `https://bait07.github.io/gallagher-luminos/`
 
 ### **Available Scripts:**
 ```bash
