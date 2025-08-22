@@ -1,0 +1,24 @@
+import React from 'react';
+import { Box } from '@mui/material';
+import Header from '../Header/Header';
+import Footer from '../Footer/Footer';
+import { LayoutProps } from './types';
+import { layoutStyles } from './styles';
+
+const Layout: React.FC<LayoutProps> = ({ children }) => {
+  const handleMenuClick = () => {
+    console.log('Menú clickeado');
+  };
+
+  return (
+    <Box sx={layoutStyles.container}>
+      <Header onMenuClick={handleMenuClick} />
+      <Box component="main" sx={layoutStyles.main}>
+        {children}
+      </Box>
+      <Footer />
+    </Box>
+  );
+};
+
+export default Layout;
