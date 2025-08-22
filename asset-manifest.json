@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gallagher-luminos/static/css/main.8d319221.css",
+    "main.js": "/gallagher-luminos/static/js/main.4668c12c.js",
+    "static/js/453.512ad68d.chunk.js": "/gallagher-luminos/static/js/453.512ad68d.chunk.js",
+    "index.html": "/gallagher-luminos/index.html",
+    "main.8d319221.css.map": "/gallagher-luminos/static/css/main.8d319221.css.map",
+    "main.4668c12c.js.map": "/gallagher-luminos/static/js/main.4668c12c.js.map",
+    "453.512ad68d.chunk.js.map": "/gallagher-luminos/static/js/453.512ad68d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8d319221.css",
+    "static/js/main.4668c12c.js"
+  ]
+}
